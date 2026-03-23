@@ -1,0 +1,55 @@
+h1 {color:rgb(245, 245, 249)}
+h1{text-align: center;}
+h1{text-decoration: underline;}
+header {
+  color: rgb(247, 247, 247);
+  padding: 40px 20px;
+}
+body {
+    background-image: linear-gradient(to right, black, #76746f);
+    color: rgb(255, 255, 255);
+}
+.container {max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.container h2{color: rgb(252, 252, 252);text-align: center;font-size: 28px;margin-bottom: 30px;text-decoration:underline;}
+.Nissan{display: flex;       
+  gap: 10px;  
+  flex-wrap: wrap;
+  max-height: 0.90%;
+  width: auto;
+  height: auto;
+  object-fit: cover;
+  justify-content: space-around;
+  align-items: center;
+ }
+ .car-card h2{text-decoration: underline;}
+ .car-card p{font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 10px;}
+.car-card h3{color: rgb(249, 248, 248); font-size: 24px;margin-bottom: 10px; text-decoration: underline;}
+.car-card {transition: all 0.3s ease;}
+.car-card:hover {transform: translateY(-5px);box-shadow: 0 8px 20px rgba(184, 5, 5);}
+.car-card{background-color: rgb(19, 17, 17);
+  padding: 30px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border-left: 5px solid var(--white);
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);}
+  footer {
+  background-color: var(--dark-blue);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 40px;
+}
+
+footer p {
+  font-size: 14px;
+}
+head{text-align: center;
+      padding: 30px 20px;
+  margin-top: 40px;
+}
+  
